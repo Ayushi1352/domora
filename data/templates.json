@@ -1,0 +1,750 @@
+{
+  "common": {
+    "theme": {
+      "fonts": {
+        "primary": "var(--font-nunito-sans)",
+        "display": "var(--font-lora)"
+      }
+    },
+    "metadata": {
+      "title": "Domora Estates | Homes to Buy, Rent & Sell with One Trusted Advisor",
+      "description": "Domora Estates helps families and investors buy, rent and sell checked villas, apartments, family houses and offices, with one advisor from the first viewing to the final signature.",
+      "lang": "en"
+    },
+    "company": {
+      "logo": "/images/domora-logo.png",
+      "logoLight": "/images/domora-logo-light.png",
+      "logoAlt": "Domora Estates",
+      "logoWidth": 819,
+      "logoHeight": 192,
+      "contactItems": [
+        {
+          "id": "phone",
+          "icon": "TbPhone",
+          "title": "Call Us",
+          "lines": [
+            "+1 0000000000"
+          ],
+          "url": "tel:+10000000000"
+        },
+        {
+          "id": "email",
+          "icon": "TbMail",
+          "title": "Email Us",
+          "lines": [
+            "info@xyz.com"
+          ],
+          "url": "mailto:info@xyz.com"
+        },
+        {
+          "id": "address",
+          "icon": "TbMapPin",
+          "title": "Visit Our Office",
+          "lines": [
+            "123 Main Street,",
+            "New York, NY 10001"
+          ],
+          "url": "https://www.google.com/maps/search/?api=1&query=123+Main+Street+New+York+NY+10001"
+        }
+      ]
+    },
+    "Footer": {
+      "description": "Checked homes, clear fees and one advisor who stays with you from the first viewing until the keys are in your hand.",
+      "socialLabel": "Follow Domora",
+      "socialLinks": [
+        {
+          "id": "instagram",
+          "icon": "FaInstagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "id": "facebook",
+          "icon": "FaFacebookF",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/"
+        },
+        {
+          "id": "linkedin",
+          "icon": "FaLinkedinIn",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/"
+        },
+        {
+          "id": "youtube",
+          "icon": "FaYoutube",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/"
+        }
+      ],
+      "linkGroups": [
+        {
+          "id": "company",
+          "title": "Company",
+          "linkIds": [
+            "home",
+            "about",
+            "process",
+            "testimonials"
+          ]
+        },
+        {
+          "id": "explore",
+          "title": "Explore",
+          "linkIds": [
+            "listings",
+            "locations",
+            "faq",
+            "#contact"
+          ]
+        }
+      ],
+      "contactTitle": "Get in Touch",
+      "contactIds": [
+        "phone",
+        "email",
+        "address"
+      ],
+      "copyrightText": "© {year} Domora Estates. All Rights Reserved. Powered by {poweredBy}.",
+      "poweredBy": {
+        "label": "Lestow",
+        "url": "https://lestow.com/"
+      }
+    }
+  },
+  "categories": {
+    "RealEstate": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "RealEstateHeader1": {
+              "logoUrl": "/",
+              "homeLabel": "Domora Estates — back to top",
+              "navLinks": [
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "about",
+                  "label": "About",
+                  "url": "#about"
+                },
+                {
+                  "id": "listings",
+                  "label": "Listings",
+                  "url": "#listings"
+                },
+                {
+                  "id": "process",
+                  "label": "How It Works",
+                  "url": "#process"
+                },
+                {
+                  "id": "locations",
+                  "label": "Locations",
+                  "url": "#locations"
+                },
+                {
+                  "id": "testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                },
+                {
+                  "id": "faq",
+                  "label": "FAQ",
+                  "url": "#faq"
+                }
+              ],
+              "buttonText": "Contact Us",
+              "buttonUrl": "#contact",
+              "mainNavLabel": "Main",
+              "mobileNavLabel": "Mobile",
+              "openMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "RealEstateHero1": {
+              "id": "home",
+              "titleTop": "Homes that fit",
+              "titleAccent": "the life you want",
+              "description": "Hand-checked villas, apartments and family houses to buy or rent, with one advisor guiding you from the first viewing to the final signature.",
+              "primaryButton": {
+                "text": "Browse Listings",
+                "url": "#listings"
+              },
+              "secondaryButton": {
+                "text": "Talk to an Advisor",
+                "url": "#contact"
+              },
+              "stats": [
+                {
+                  "id": "sold",
+                  "value": "2,400+",
+                  "label": "Homes sold"
+                },
+                {
+                  "id": "listings",
+                  "value": "380+",
+                  "label": "Live listings"
+                },
+                {
+                  "id": "areas",
+                  "value": "24",
+                  "label": "Neighbourhoods"
+                }
+              ],
+              "badge": {
+                "icon": "TbShieldCheck",
+                "value": "100%",
+                "label": "Verified listings"
+              },
+              "image": "/images/hero-poolside-house.webp",
+              "imageAlt": "A white single-storey modern house with glass walls beside a turquoise pool and palm trees"
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "RealEstateAbout1": {
+              "id": "about",
+              "label": "About Domora",
+              "titleTop": "Real estate,",
+              "titleAccent": "made personal",
+              "description": "A team of 40 advisors with fewer listings, every one checked, and the same person by your side from start to finish.",
+              "features": [
+                {
+                  "id": "verified",
+                  "icon": "TbShieldCheck",
+                  "title": "Every listing checked",
+                  "text": "Title, permits and the home itself are inspected before it goes live."
+                },
+                {
+                  "id": "advisor",
+                  "icon": "TbUserHeart",
+                  "title": "One advisor, start to finish",
+                  "text": "The person who shows you the home also handles the offer and the paperwork."
+                }
+              ],
+              "badge": {
+                "value": "15+",
+                "label": "Years helping\nfamilies move"
+              },
+              "primaryImage": "/images/about-blue-living-room.webp",
+              "primaryImageAlt": "A bright living room with a white sofa, navy cushions and a large flower painting between two windows",
+              "secondaryImage": "/images/about-house-keys.webp",
+              "secondaryImageAlt": "A small model house with a red front beside a set of house keys on a wooden table"
+            }
+          }
+        },
+        "Properties": {
+          "variants": {
+            "RealEstateProperties1": {
+              "id": "listings",
+              "label": "Featured Listings",
+              "titleTop": "Homes ready",
+              "titleAccent": "for a viewing",
+              "description": "A few of this month’s most asked-about homes and spaces, each one checked by our team.",
+              "filtersLabel": "Show listings by type",
+              "typeOptions": [
+                {
+                  "value": "",
+                  "label": "All types"
+                },
+                {
+                  "value": "villa",
+                  "label": "Villa"
+                },
+                {
+                  "value": "apartment",
+                  "label": "Apartment"
+                },
+                {
+                  "value": "house",
+                  "label": "House"
+                },
+                {
+                  "value": "commercial",
+                  "label": "Commercial"
+                }
+              ],
+              "searchLabel": "Your search",
+              "resetLabel": "Clear search",
+              "emptyText": "Nothing matches this search yet. Tell us what you are looking for and we will find it for you.",
+              "detailsText": "Book a viewing",
+              "detailsUrl": "#contact",
+              "items": [
+                {
+                  "id": "palm-crest-villa",
+                  "status": "sale",
+                  "statusLabel": "For Sale",
+                  "category": "villa",
+                  "location": "hillside",
+                  "title": "Palm Crest Villa",
+                  "address": "18 Crestview Drive, Hillside",
+                  "price": "₹4.25 Cr",
+                  "features": [
+                    {
+                      "id": "beds",
+                      "icon": "TbBed",
+                      "text": "5 Beds"
+                    },
+                    {
+                      "id": "baths",
+                      "icon": "TbBath",
+                      "text": "4 Baths"
+                    },
+                    {
+                      "id": "area",
+                      "icon": "TbRulerMeasure",
+                      "text": "4,600 sq ft"
+                    }
+                  ],
+                  "image": "/images/listing-palm-crest-villa.webp",
+                  "imageAlt": "A white two-storey villa with a covered terrace and a long pool in front"
+                },
+                {
+                  "id": "harbor-view-residences",
+                  "status": "sale",
+                  "statusLabel": "For Sale",
+                  "category": "apartment",
+                  "location": "waterfront",
+                  "title": "Harbor View Residences",
+                  "address": "Pier 9, Waterfront",
+                  "price": "₹1.35 Cr",
+                  "features": [
+                    {
+                      "id": "beds",
+                      "icon": "TbBed",
+                      "text": "3 Beds"
+                    },
+                    {
+                      "id": "baths",
+                      "icon": "TbBath",
+                      "text": "2 Baths"
+                    },
+                    {
+                      "id": "area",
+                      "icon": "TbRulerMeasure",
+                      "text": "1,450 sq ft"
+                    }
+                  ],
+                  "image": "/images/listing-harbor-view.webp",
+                  "imageAlt": "A blue-grey apartment building with rows of black balconies and an orange corner"
+                },
+                {
+                  "id": "linden-loft",
+                  "status": "rent",
+                  "statusLabel": "For Rent",
+                  "category": "apartment",
+                  "location": "downtown",
+                  "title": "The Linden Loft",
+                  "address": "212 Linden Avenue, Downtown",
+                  "price": "₹65,000",
+                  "priceSuffix": "/month",
+                  "features": [
+                    {
+                      "id": "beds",
+                      "icon": "TbBed",
+                      "text": "2 Beds"
+                    },
+                    {
+                      "id": "baths",
+                      "icon": "TbBath",
+                      "text": "2 Baths"
+                    },
+                    {
+                      "id": "area",
+                      "icon": "TbRulerMeasure",
+                      "text": "1,100 sq ft"
+                    }
+                  ],
+                  "image": "/images/listing-linden-loft.webp",
+                  "imageAlt": "An open-plan loft with a tan leather sofa, plants and a kitchen at the back"
+                },
+                {
+                  "id": "willow-creek-house",
+                  "status": "sale",
+                  "statusLabel": "For Sale",
+                  "category": "house",
+                  "location": "suburbs",
+                  "title": "Willow Creek House",
+                  "address": "7 Willow Lane, Green Suburbs",
+                  "price": "₹2.10 Cr",
+                  "features": [
+                    {
+                      "id": "beds",
+                      "icon": "TbBed",
+                      "text": "4 Beds"
+                    },
+                    {
+                      "id": "baths",
+                      "icon": "TbBath",
+                      "text": "3 Baths"
+                    },
+                    {
+                      "id": "area",
+                      "icon": "TbRulerMeasure",
+                      "text": "3,200 sq ft"
+                    }
+                  ],
+                  "image": "/images/listing-willow-creek.webp",
+                  "imageAlt": "A white family house with grey gables and a wide porch behind a green lawn"
+                },
+                {
+                  "id": "sunset-terrace-villa",
+                  "status": "rent",
+                  "statusLabel": "For Rent",
+                  "category": "villa",
+                  "location": "hillside",
+                  "title": "Sunset Terrace Villa",
+                  "address": "41 Ridge Road, Hillside",
+                  "price": "₹1,85,000",
+                  "priceSuffix": "/month",
+                  "features": [
+                    {
+                      "id": "beds",
+                      "icon": "TbBed",
+                      "text": "6 Beds"
+                    },
+                    {
+                      "id": "baths",
+                      "icon": "TbBath",
+                      "text": "5 Baths"
+                    },
+                    {
+                      "id": "area",
+                      "icon": "TbRulerMeasure",
+                      "text": "5,800 sq ft"
+                    }
+                  ],
+                  "image": "/images/listing-sunset-terrace.webp",
+                  "imageAlt": "A warm-toned villa with arched windows, a round hot tub and a pool at sunset"
+                },
+                {
+                  "id": "meridian-office-suites",
+                  "status": "rent",
+                  "statusLabel": "For Rent",
+                  "category": "commercial",
+                  "location": "downtown",
+                  "title": "Meridian Office Suites",
+                  "address": "Meridian Tower, Downtown",
+                  "price": "₹3,50,000",
+                  "priceSuffix": "/month",
+                  "features": [
+                    {
+                      "id": "area",
+                      "icon": "TbRulerMeasure",
+                      "text": "6,000 sq ft"
+                    },
+                    {
+                      "id": "floor",
+                      "icon": "TbStairs",
+                      "text": "18th Floor"
+                    },
+                    {
+                      "id": "parking",
+                      "icon": "TbParking",
+                      "text": "12 Parking"
+                    }
+                  ],
+                  "image": "/images/listing-meridian-offices.webp",
+                  "imageAlt": "Glass office towers against a clear blue sky"
+                }
+              ]
+            }
+          }
+        },
+        "Process": {
+          "variants": {
+            "RealEstateProcess1": {
+              "id": "process",
+              "label": "How It Works",
+              "titleTop": "From first search",
+              "titleAccent": "to front door",
+              "description": "Four clear steps, one advisor and no surprises along the way.",
+              "stepLabel": "Step {number}",
+              "items": [
+                {
+                  "id": "brief",
+                  "icon": "TbMessageCircle",
+                  "title": "Share your wish list",
+                  "text": "Tell us your budget, area and must-haves in a free 20-minute call."
+                },
+                {
+                  "id": "tour",
+                  "icon": "TbCalendarEvent",
+                  "title": "Tour your shortlist",
+                  "text": "We book back-to-back viewings of homes that truly match, in person or by video."
+                },
+                {
+                  "id": "offer",
+                  "icon": "TbFileCertificate",
+                  "title": "Make a confident offer",
+                  "text": "We check the price against recent sales and negotiate the terms for you."
+                },
+                {
+                  "id": "move",
+                  "icon": "TbKey",
+                  "title": "Get your keys",
+                  "text": "Loan, legal checks and handover are handled, so moving day is the easy part."
+                }
+              ]
+            }
+          }
+        },
+        "Locations": {
+          "variants": {
+            "RealEstateLocations1": {
+              "id": "locations",
+              "label": "Neighbourhoods",
+              "titleTop": "Explore homes",
+              "titleAccent": "by neighbourhood",
+              "description": "From city lofts to quiet streets with gardens, pick an area to see what is available there right now.",
+              "buttonText": "View homes",
+              "resultsUrl": "#listings",
+              "items": [
+                {
+                  "id": "downtown",
+                  "title": "Downtown",
+                  "text": "Lofts and offices close to everything",
+                  "image": "/images/location-downtown.webp",
+                  "imageAlt": "Downtown towers at sunrise with a long avenue between them"
+                },
+                {
+                  "id": "waterfront",
+                  "title": "Waterfront",
+                  "text": "Apartments with views over the harbour",
+                  "image": "/images/location-waterfront.webp",
+                  "imageAlt": "A city skyline across calm water at dusk under a pale moon"
+                },
+                {
+                  "id": "suburbs",
+                  "title": "Green Suburbs",
+                  "text": "Family houses with lawns and good schools",
+                  "image": "/images/location-suburbs.webp",
+                  "imageAlt": "A brick and stone family house with a double garage on a quiet suburban street"
+                },
+                {
+                  "id": "hillside",
+                  "title": "Hillside",
+                  "text": "Villas with space, privacy and sunsets",
+                  "image": "/images/location-hillside.webp",
+                  "imageAlt": "A large wooden house on a green hill at sunset"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "RealEstateTestimonials1": {
+              "id": "testimonials",
+              "label": "Testimonials",
+              "titleTop": "Stories from",
+              "titleAccent": "new homeowners",
+              "rating": 4.9,
+              "ratingText": "Average from 1,200+ reviews",
+              "ratingLabel": "{stars} out of 5 stars",
+              "showLabel": "Show the review by {name}",
+              "items": [
+                {
+                  "id": "emily-carter",
+                  "quote": "We had viewed more than twenty homes on our own before we found Domora. Our advisor showed us four, and we bought the second one. She even sat with us at the bank.",
+                  "name": "Emily Carter",
+                  "role": "Bought in Green Suburbs",
+                  "stars": 5,
+                  "image": "/images/review-emily.webp",
+                  "imageAlt": "Emily Carter smiling in a grey blazer"
+                },
+                {
+                  "id": "daniel-reyes",
+                  "quote": "I was renting out my apartment from abroad, and Domora handled the tenants, the contract and the repairs. I always knew what was happening without a single late-night call.",
+                  "name": "Daniel Reyes",
+                  "role": "Landlord, Waterfront",
+                  "stars": 5,
+                  "image": "/images/review-daniel.webp",
+                  "imageAlt": "Daniel Reyes smiling in a white T-shirt"
+                },
+                {
+                  "id": "amara-okafor",
+                  "quote": "Their price check saved us from overpaying by almost forty thousand. The fee was exactly what they quoted on day one, and the move-in was seamless.",
+                  "name": "Amara Okafor",
+                  "role": "Bought a villa in Hillside",
+                  "stars": 5,
+                  "image": "/images/review-amara.webp",
+                  "imageAlt": "Amara Okafor with long brown hair in a striped shirt, smiling softly"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "RealEstateFaq1": {
+              "id": "faq",
+              "label": "FAQ",
+              "titleTop": "Questions,",
+              "titleAccent": "answered",
+              "description": "What buyers, renters and sellers most often ask us before getting started.",
+              "help": {
+                "icon": "TbHeadset",
+                "title": "Still unsure about something?",
+                "text": "Talk to an advisor. We usually reply within the hour.",
+                "buttonText": "Call {phone}",
+                "buttonContactId": "phone",
+                "buttonIcon": "TbPhone"
+              },
+              "items": [
+                {
+                  "id": "fee",
+                  "question": "How much does Domora charge?",
+                  "answer": "Our fee depends on the property and the service, and you get it in writing before the first viewing. There are no extra charges later."
+                },
+                {
+                  "id": "checks",
+                  "question": "What do you check before listing a home?",
+                  "answer": "We verify the title and permits, inspect the property in person and confirm that the price and details in the listing are correct."
+                },
+                {
+                  "id": "video",
+                  "question": "Can I view homes without travelling?",
+                  "answer": "Yes. Your advisor can walk you through any home on a live video call and answer questions as you go."
+                },
+                {
+                  "id": "loan",
+                  "question": "Do you help with home loans?",
+                  "answer": "We compare offers from several banks, help you prepare the documents and stay in touch with the lender until the loan is approved."
+                },
+                {
+                  "id": "selling",
+                  "question": "How fast can you sell my property?",
+                  "answer": "Most homes we list sell within six to ten weeks. We start with a free valuation and a clear plan for photos, viewings and pricing."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "RealEstateContact1": {
+              "id": "contact",
+              "label": "Contact Us",
+              "titleTop": "Let’s find your",
+              "titleAccent": "next address",
+              "description": "Share a few details and an advisor will call you back within one working day.",
+              "info": {
+                "title": "Reach our office"
+              },
+              "form": {
+                "title": "Book a free consultation"
+              }
+            }
+          }
+        },
+        "EnquiryForm": {
+          "variants": {
+            "RealEstateEnquiryForm1": {
+              "fields": {
+                "name": {
+                  "placeholder": "Full name *",
+                  "icon": "TbUser"
+                },
+                "phone": {
+                  "placeholder": "Phone *",
+                  "icon": "TbPhone"
+                },
+                "email": {
+                  "placeholder": "Email *",
+                  "icon": "TbMail"
+                },
+                "interest": {
+                  "placeholder": "I want to *",
+                  "icon": "TbHome2"
+                },
+                "budget": {
+                  "placeholder": "Budget",
+                  "icon": "TbWallet"
+                },
+                "message": {
+                  "placeholder": "Anything else we should know? (optional)",
+                  "icon": "TbMessage2"
+                }
+              },
+              "interestOptions": [
+                "Buy a home",
+                "Rent a home",
+                "Sell my property",
+                "Invest in property",
+                "Lease a commercial space"
+              ],
+              "budgetOptions": [
+                "Under ₹50 Lakh",
+                "₹50 Lakh – ₹1 Cr",
+                "₹1 Cr – ₹2 Cr",
+                "Above ₹2 Cr",
+                "Not sure yet"
+              ],
+              "button": "Send Request",
+              "sending": "Sending...",
+              "note": "No spam. We only call about your request.",
+              "successTitle": "Thank you, {name}!",
+              "success": "Your request is in. An advisor will call you within one working day.",
+              "closeLabel": "Close message"
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "RealEstateHeader1",
+            "Footer": "common.Footer"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Hero",
+                  "component": "RealEstateHero1"
+                },
+                {
+                  "key": "About",
+                  "component": "RealEstateAbout1"
+                },
+                {
+                  "key": "Properties",
+                  "component": "RealEstateProperties1"
+                },
+                {
+                  "key": "Process",
+                  "component": "RealEstateProcess1"
+                },
+                {
+                  "key": "Locations",
+                  "component": "RealEstateLocations1"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "RealEstateTestimonials1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "RealEstateFaq1"
+                },
+                {
+                  "key": "Contact",
+                  "component": "RealEstateContact1"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

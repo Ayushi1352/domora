@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: Arial, sans-serif;
+  --font-display: Arial, sans-serif;
+
+  /* Domora theme: soft off-white and mint with a calm teal accent, deep teal-green text and warm gold stars */
+  /* Deep teal-green (titles, the footer) */
+  --color-ink: #17302f;
+  /* lines on the dark footer */
+  --color-ink-line: #2c4a48;
+  /* Teal (buttons, highlighted title words, icons), deeper on hover, light on the footer, pale for tints */
+  --color-teal: #1d7a74;
+  --color-teal-deep: #155f5a;
+  --color-teal-light: #8fcfc7;
+  --color-teal-soft: #dcefec;
+  /* Warm gold (stars, the "For Rent" dot) */
+  --color-gold: #e0a43a;
+
+  /* Text */
+  --color-text: #3f5452;
+  --color-text-soft: #556967;
+  --color-text-muted: #6f8280;
+  --color-white: #ffffff;
+  --color-white-70: rgba(255, 255, 255, 0.7);
+
+  /* Backgrounds and borders */
+  --color-bg-main: #f7fbfa;
+  /* soft mint: the listings, the testimonials and the contact section */
+  --color-bg-mint: #e9f3f1;
+  /* Shown on both sides of the page when the screen is wider than 1920px (or the browser is zoomed out). */
+  --color-bg-backdrop: #dde9e6;
+  --color-border: #dbe7e4;
+  --color-border-strong: #c3d5d1;
+
+  /* Shadows and overlays */
+  --color-shadow: rgba(23, 48, 47, 0.12);
+  --color-shadow-strong: rgba(23, 48, 47, 0.24);
+  --color-overlay: rgba(23, 48, 47, 0.45);
+  /* the glow under the teal buttons */
+  --color-shadow-teal: rgba(29, 122, 116, 0.4);
+  /* the teal ring around a form field in focus */
+  --color-teal-ring: rgba(29, 122, 116, 0.16);
+  /* the frosted chips over photos */
+  --color-glass: rgba(255, 255, 255, 0.88);
+}
