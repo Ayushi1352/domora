@@ -17,7 +17,7 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
 
   return (
     <section id={data.id} className="bg-[var(--color-bg-main)] lg:flex lg:h-[min(100svh,75rem)] lg:min-h-[48rem] lg:flex-col">
-      <div className={`pb-12 pt-24 sm:pb-16 sm:pt-28 lg:flex lg:min-h-0 lg:flex-1 lg:flex-col lg:pb-[2.4rem] lg:pt-[8.4rem] ${sidePadding}`}>
+      <div className={`pb-14 pt-24 sm:pb-20 sm:pt-28 lg:flex lg:min-h-0 lg:flex-1 lg:flex-col lg:pb-[5.5rem] lg:pt-[8.4rem] ${sidePadding}`}>
         <div className="grid gap-6 lg:shrink-0 lg:grid-cols-[1fr_40rem] lg:items-end lg:gap-[6rem]">
           <div data-reveal>
             <h1 className="font-display text-[length:min(2.9rem,calc((100vw-2rem)/7.2))] font-semibold leading-[1] tracking-[-0.01em] text-[var(--color-ink)] sm:text-[4.4rem] lg:text-[5.2rem] lg:leading-[5.6rem]">
@@ -52,15 +52,15 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
         </div>
 
         <div data-reveal className="relative mt-8 lg:mt-[2.2rem] lg:min-h-[16rem] lg:flex-1">
-          <div className="relative aspect-[16/10] overflow-hidden rounded-lg sm:aspect-[16/9] lg:aspect-auto lg:h-full lg:rounded-[1rem]">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-lg sm:aspect-[16/9] lg:aspect-auto lg:h-full lg:rounded-[1rem]">
             <Image src={data.image} alt={data.imageAlt} fill preload quality={90} sizes="(min-width: 1920px) 1696px, 92vw" className="object-cover" />
-            <p className="absolute right-3 top-3 flex items-center gap-2.5 rounded-md bg-[var(--color-glass)] py-2 pl-2 pr-4 backdrop-blur-md sm:right-5 sm:top-5 lg:right-[2rem] lg:top-[2rem] lg:gap-[1rem] lg:rounded-[0.6rem] lg:py-[0.9rem] lg:pl-[0.9rem] lg:pr-[1.8rem]">
-              <span className="grid size-9 shrink-0 place-items-center rounded-md bg-[var(--color-teal)] text-[var(--color-white)] lg:size-[3.6rem] lg:rounded-[0.5rem]">
-                <Icon name={data.badge.icon} className="size-5 lg:size-[1.9rem]" strokeWidth={1.8} />
+            <p className="absolute right-2 top-2 flex items-center gap-2 rounded-md bg-[var(--color-glass)] py-1.5 pl-1.5 pr-3 backdrop-blur-md sm:right-5 sm:top-5 sm:gap-2.5 sm:py-2 sm:pl-2 sm:pr-4 lg:right-[2rem] lg:top-[2rem] lg:gap-[1rem] lg:rounded-[0.6rem] lg:py-[0.9rem] lg:pl-[0.9rem] lg:pr-[1.8rem]">
+              <span className="grid size-7 shrink-0 place-items-center rounded bg-[var(--color-teal)] text-[var(--color-white)] sm:size-9 sm:rounded-md lg:size-[3.6rem] lg:rounded-[0.5rem]">
+                <Icon name={data.badge.icon} className="size-4 sm:size-5 lg:size-[1.9rem]" strokeWidth={1.8} />
               </span>
               <span className="flex flex-col">
-                <span className="font-display text-[1.1rem] font-semibold leading-none text-[var(--color-ink)] lg:text-[2rem]">{data.badge.value}</span>
-                <span className="mt-0.5 font-sans text-[0.75rem] font-medium text-[var(--color-text-soft)] lg:mt-[0.3rem] lg:text-[1.1rem]">{data.badge.label}</span>
+                <span className="font-display text-[0.95rem] font-semibold leading-none text-[var(--color-ink)] sm:text-[1.1rem] lg:text-[2rem]">{data.badge.value}</span>
+                <span className="mt-0.5 font-sans text-[0.68rem] font-medium text-[var(--color-text-soft)] sm:text-[0.75rem] lg:mt-[0.3rem] lg:text-[1.1rem]">{data.badge.label}</span>
               </span>
             </p>
           </div>

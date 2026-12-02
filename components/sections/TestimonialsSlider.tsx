@@ -57,7 +57,7 @@ export const TestimonialsSlider = ({ data }: { data: TestimonialsData }) => {
                   <Image src={client.image} alt="" fill quality={90} sizes="(min-width: 1024px) 5rem, 3rem" className="object-cover" />
                 </span>
                 <span className="hidden min-w-0 md:block">
-                  <span className="block font-sans text-[1rem] font-bold text-[var(--color-ink)] lg:text-[1.45rem]">{client.name}</span>
+                  <span className="block font-sans text-[1rem] font-bold text-[var(--color-ink)] transition-colors group-hover:text-[var(--color-teal)] lg:text-[1.45rem]">{client.name}</span>
                   <span className="block font-sans text-[0.85rem] text-[var(--color-text-muted)] lg:text-[1.2rem]">{client.role}</span>
                 </span>
               </button>

@@ -1,5 +1,5 @@
 /**
- * Space of a section above and below its content: phones 56px · tablets 80px · from 1024px up 5.5rem (on the 1920px
+ * Space of a section above and below its content, the same for every section (the hero's bottom too): phones 56px · tablets 80px · from 1024px up 5.5rem (on the 1920px
  * canvas: 88px, so 66px at 1440px and 47px at 1024px).
  */
 export const sectionSpace = "py-14 sm:py-20 lg:py-[5.5rem]";

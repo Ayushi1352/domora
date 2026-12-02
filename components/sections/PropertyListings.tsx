@@ -92,7 +92,7 @@ export const PropertyListings = ({ data, locations }: { data: PropertiesData; lo
           data-reveal
           role="group"
           aria-label={data.filtersLabel}
-          className="-mx-4 flex gap-6 overflow-x-auto border-b [scrollbar-width:none] [&::-webkit-scrollbar]:hidden border-[var(--color-border-strong)] px-4 sm:mx-0 sm:px-0 lg:shrink-0 lg:gap-[2.6rem] lg:border-b-[0.0625rem]"
+          className="flex flex-wrap gap-x-4 gap-y-1 border-b border-[var(--color-border-strong)] sm:gap-x-6 lg:shrink-0 lg:flex-nowrap lg:gap-[2.6rem] lg:border-b-[0.0625rem]"
         >
           {data.typeOptions.map((type) => {
             const current = search.category === type.value;
@@ -102,7 +102,7 @@ export const PropertyListings = ({ data, locations }: { data: PropertiesData; lo
                 type="button"
                 aria-pressed={current}
                 onClick={() => setSearch((value) => ({ ...value, category: type.value }))}
-                className={`relative shrink-0 whitespace-nowrap pb-3 font-sans text-[0.95rem] font-bold transition-colors after:absolute after:inset-x-0 after:-bottom-px after:h-[2px] after:transition-colors lg:pb-[1.1rem] lg:text-[1.35rem] lg:after:h-[0.15rem] ${
+                className={`relative shrink-0 whitespace-nowrap pb-3 font-sans text-[0.85rem] font-bold sm:text-[0.95rem] transition-colors after:absolute after:inset-x-0 after:-bottom-px after:h-[2px] after:transition-colors lg:pb-[1.1rem] lg:text-[1.35rem] lg:after:h-[0.15rem] ${
                   current ? "text-[var(--color-ink)] after:bg-[var(--color-teal)]" : "text-[var(--color-text-muted)] after:bg-transparent hover:text-[var(--color-ink)]"
                 }`}
               >
@@ -122,7 +122,7 @@ export const PropertyListings = ({ data, locations }: { data: PropertiesData; lo
           <button
             type="button"
             onClick={() => setSearch(emptySearch)}
-            className="inline-flex items-center gap-1 px-2 py-1 font-sans text-[0.85rem] font-bold text-[var(--color-teal)] underline-offset-4 hover:underline lg:gap-[0.3rem] lg:px-[0.6rem] lg:py-[0.4rem] lg:text-[1.2rem]"
+            className="inline-flex items-center gap-1 px-2 py-1 font-sans text-[0.85rem] font-bold text-[var(--color-teal)] underline-offset-4 transition-colors hover:text-[var(--color-teal-deep)] hover:underline lg:gap-[0.3rem] lg:px-[0.6rem] lg:py-[0.4rem] lg:text-[1.2rem]"
           >
             <Icon name="TbX" className="size-4 lg:size-[1.3rem]" strokeWidth={2.2} />
             {data.resetLabel}

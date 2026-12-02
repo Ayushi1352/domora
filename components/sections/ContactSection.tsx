@@ -32,7 +32,7 @@ export const ContactSection = ({ data, form, company }: { data?: ContactData; fo
                   </span>
                   <span className="min-w-0">
                     <span className="block font-sans text-[0.8rem] font-medium text-[var(--color-text-muted)] lg:text-[1.15rem]">{item.title}</span>
-                    <span className="mt-0.5 block whitespace-pre-line font-sans text-[0.98rem] font-bold text-[var(--color-ink)] lg:mt-[0.3rem] lg:text-[1.35rem] lg:leading-[2rem]">
+                    <span className="mt-0.5 block whitespace-pre-line font-sans text-[0.98rem] font-bold text-[var(--color-ink)] transition-colors group-hover:text-[var(--color-teal)] lg:mt-[0.3rem] lg:text-[1.35rem] lg:leading-[2rem]">
                       {item.lines.join("\n")}
                     </span>
                   </span>

@@ -38,9 +38,9 @@ export const AboutSection = ({ data }: { data?: AboutData }) => {
           <div className="absolute bottom-0 right-0 h-[86%] w-[48%] overflow-hidden rounded-lg lg:rounded-[1rem]">
             <Image src={data.secondaryImage} alt={data.secondaryImageAlt} fill quality={90} sizes="(min-width: 1024px) 16vw, (min-width: 640px) 18rem, 46vw" className="object-cover" />
           </div>
-          <p className="absolute left-1/2 top-[6%] flex w-[32%] -translate-x-1/2 flex-col rounded-lg bg-[var(--color-teal)] p-3 text-[var(--color-white)] shadow-[0_1.4rem_2.8rem_-1.6rem_var(--color-shadow-teal)] sm:p-4 lg:rounded-[1rem] lg:p-[1.8rem]">
-            <span className="font-display text-[1.7rem] font-semibold leading-none tracking-[-0.01em] sm:text-[2.2rem] lg:text-[3.8rem]">{data.badge.value}</span>
-            <span className="mt-1.5 whitespace-pre-line font-sans text-[0.75rem] font-medium leading-snug text-[var(--color-white)] sm:text-[0.85rem] lg:mt-[0.6rem] lg:text-[1.15rem]">{data.badge.label}</span>
+          <p className="absolute left-1/2 top-[4%] flex -translate-x-1/2 flex-col rounded-md bg-[var(--color-teal)] px-2.5 py-2 text-[var(--color-white)] shadow-[0_1.4rem_2.8rem_-1.6rem_var(--color-shadow-teal)] sm:rounded-lg sm:p-4 lg:top-[6%] lg:w-[32%] lg:rounded-[1rem] lg:p-[1.8rem]">
+            <span className="font-display text-[1.3rem] font-semibold leading-none tracking-[-0.01em] sm:text-[2.2rem] lg:text-[3.8rem]">{data.badge.value}</span>
+            <span className="mt-1 whitespace-pre-line font-sans text-[0.66rem] font-medium leading-snug text-[var(--color-white)] sm:mt-1.5 sm:text-[0.85rem] lg:mt-[0.6rem] lg:text-[1.15rem]">{data.badge.label}</span>
           </p>
         </div>
       </div>

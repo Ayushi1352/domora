@@ -16,9 +16,10 @@ export const LocationsSection = ({ data }: { data?: LocationsData }) => {
     <section id={data.id} className={`bg-[var(--color-bg-main)] ${scrollMargin} ${sectionSpace}`}>
       <SectionTitle data={data} align="center" breakAccent className={sidePadding} />
 
-      {/* phones: the side padding becomes scroll padding, so the first card lines up with the text */}
+      {/* phones: the side padding becomes scroll padding, so the first card lines up with the text; the scroller's
+          bottom padding sits inside the section's own space (-mb-2), so the gap below stays the same as elsewhere */}
       <ul
-        className={`mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-4 pb-2 sm:scroll-px-6 md:grid md:snap-none md:grid-cols-2 md:gap-6 md:overflow-visible md:pb-0 lg:mt-[4rem] lg:grid-cols-4 lg:gap-[2.4rem] ${sidePadding}`}
+        className={`-mb-2 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-4 pb-2 sm:scroll-px-6 md:mb-0 md:grid md:snap-none md:grid-cols-2 md:gap-6 md:overflow-visible md:pb-0 lg:mt-[4rem] lg:grid-cols-4 lg:gap-[2.4rem] ${sidePadding}`}
       >
         {data.items.map((item, index) => (
           <li key={item.id} data-reveal data-reveal-delay={index * 90} className="group relative w-[78%] shrink-0 snap-start sm:w-[46%] md:w-auto">

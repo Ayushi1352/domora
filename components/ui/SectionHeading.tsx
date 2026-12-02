@@ -12,13 +12,12 @@ const introSize = "text-base leading-[1.7] sm:text-[1.05rem] lg:text-[1.45rem] l
 
 type SectionLabelProps = {
   label: string;
-  className?: string;
 };
 
 /** Small teal capitals after a short teal line: "— FEATURED LISTINGS" */
-const SectionLabel = ({ label, className = "" }: SectionLabelProps) => (
+const SectionLabel = ({ label }: SectionLabelProps) => (
   <p
-    className={`flex items-center gap-3 font-sans text-[0.78rem] font-bold uppercase leading-none tracking-[0.18em] text-[var(--color-teal)] sm:text-[0.82rem] lg:gap-[1rem] lg:text-[1.15rem] ${className}`}
+    className="flex items-center gap-3 font-sans text-[0.78rem] font-bold uppercase leading-none tracking-[0.18em] text-[var(--color-teal)] sm:text-[0.82rem] lg:gap-[1rem] lg:text-[1.15rem]"
   >
     <span aria-hidden="true" className="h-[2px] w-7 shrink-0 bg-[var(--color-teal)] lg:h-[0.125rem] lg:w-[2.8rem]" />
     {label}
