@@ -214,10 +214,10 @@ export interface TestimonialsData {
   label: string;
   titleTop: string;
   titleAccent: string;
-  rating: number;
-  ratingText: string;
   ratingLabel: string;
   showLabel: string;
+  previousLabel: string;
+  nextLabel: string;
   items: TestimonialItem[];
 }
 

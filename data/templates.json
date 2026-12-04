@@ -547,10 +547,10 @@
               "label": "Testimonials",
               "titleTop": "Stories from",
               "titleAccent": "new homeowners",
-              "rating": 4.9,
-              "ratingText": "Average from 1,200+ reviews",
               "ratingLabel": "{stars} out of 5 stars",
               "showLabel": "Show the review by {name}",
+              "previousLabel": "Previous review",
+              "nextLabel": "Next review",
               "items": [
                 {
                   "id": "emily-carter",

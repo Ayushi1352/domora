@@ -15,7 +15,8 @@ const matches = (item: PropertyItem, search: PropertySearch) =>
  * A white card: the photo with a "For Sale" / "For Rent" chip (a teal dot for sale, gold for rent) and the price on a
  * white label over its bottom-left corner; then the name, the address and the three details split by dots; at the
  * bottom, after a thin line, "Book a viewing" with a round arrow that turns teal on hover.
- * On hover the card lifts and the photo zooms in a little. Cards that appear after a filter change fade in.
+ * On hover the card lifts and the photo zooms in a little; the text part overlaps the photo by one pixel, so no sliver
+ * of the zooming photo shows between the price label and the name. Cards that appear after a filter change fade in.
  */
 const PropertyCard = ({ item, detailsText, detailsUrl }: { item: PropertyItem; detailsText: string; detailsUrl: string }) => (
   <li className="group flex flex-col overflow-hidden rounded-lg bg-[var(--color-white)] transition-[opacity,transform,box-shadow] duration-500 starting:translate-y-4 starting:opacity-0 hover:-translate-y-1.5 hover:shadow-[0_2.4rem_4rem_-2.6rem_var(--color-shadow-strong)] lg:rounded-[1rem]">
@@ -38,7 +39,7 @@ const PropertyCard = ({ item, detailsText, detailsUrl }: { item: PropertyItem; d
       </p>
     </div>
 
-    <div className="flex flex-1 flex-col px-4 pb-4 pt-3 lg:px-[1.8rem] lg:pb-[1.6rem] lg:pt-[1.2rem]">
+    <div className="relative -mt-px flex flex-1 flex-col bg-[var(--color-white)] px-4 pb-4 pt-[calc(0.75rem+1px)] lg:px-[1.8rem] lg:pb-[1.6rem] lg:pt-[calc(1.2rem+1px)]">
       <h3 className="font-display text-[1.25rem] font-semibold leading-tight tracking-[-0.01em] text-[var(--color-ink)] lg:text-[1.95rem]">{item.title}</h3>
       <p className="mt-1.5 flex items-center gap-1.5 font-sans text-[0.9rem] text-[var(--color-text-soft)] lg:mt-[0.5rem] lg:gap-[0.5rem] lg:text-[1.3rem]">
         <Icon name="TbMapPin" className="size-4 shrink-0 text-[var(--color-teal)] lg:size-[1.5rem]" strokeWidth={1.8} />
